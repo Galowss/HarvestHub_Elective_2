@@ -1,0 +1,18 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "Command Prompt": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": ["/K", "chcp 65001"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "terminal.integrated.commandsToSkipShell": [
+    "workbench.action.terminal.new",
+    "workbench.action.terminal.kill",
+    "workbench.action.terminal.clear",
+    "workbench.action.terminal.copySelection",
+    "workbench.action.terminal.paste",
+    "workbench.action.terminal.find",
+    "workbench.action.terminal.focus"
+  ]
+}
